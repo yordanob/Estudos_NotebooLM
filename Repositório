@@ -1,0 +1,44 @@
+Projeto: Criação de um perfil profissional em Linkedin.
+
+Contexto e Objetivos: Este projeto tem como objetivo estudar e entender as melhores práticas para criar um perfil profissional em Linkedin
+A ideia é conseguir um perfil mais atrativo para recrutadores.
+
+Fontes utilizadas: 
+https://www.youtube.com/watch?v=R_eV2jOSjv0
+https://www.youtube.com/watch?v=iTcvC3MeYVc
+https://www.youtube.com/watch?v=lJarHybdQXs
+https://www.linkedin.com/help/linkedin
+https://blog.hubspot.com/marketing/linkedin-profile-tips
+EBook_LinkedIn_JA_RiodeJaneiro_2023_
+EBook_Linkedin
+EBook_Fundamentos do LinkedIn Guia do recrutador moderno
+
+Engenharia de Prompts:
+Prompt 1: Por que devo ter um perfil no LinkedIn?
+Recebemos uma resposta indicando como ajudaria a ter um perfil para ocupar nosso lugar no mercado
+Prompt 2: O que meu perfil deve incluir?
+O sistema indicou uma resposta geral com recomendações básicas 
+Prompt 3: O que meu perfil deve incluir para torná-lo mais profissional, especialmente se eu quiser ser notado na área de tecnologia?
+As informações fornecidas foram mais completas e estrategicas e adaptadas al perfil específico indicado (tecnologia)
+
+Problemas encontrados:
+Respostas genéricas
+Foi necessário ser mais especificos com os prompts para conseguir obter respostas mas personalizadas e refinadas.
+
+Miniguia de estudo
+Resumo: O Linkedin é uma das redes mais importantes do mundo e ter um perfil otimizado aumenta as chances de conseguir emprego, oportunidades profissionais e criar um solido networking.
+Um bom perfil deve incluir: Foto profissional, título claro e estratégico, resumo atrativo, experiência, habilidades e certificações e projetos.
+
+Glossário
+LinkedIn: Rede social profissional voltada para emprego e networking.
+Networking: Construção de relacionamentos profissionais.
+Headline: Título profissional que aparece abaixo do nome.
+Palavras-chave: Termos estratégicos usados para aparecer em buscas de recrutadores.
+Recrutador: Profissional responsável por buscar candidatos para empresas.
+
+Prompts reutilizáveis
+Gere um resumo profissional para LinkedIn
+Otimize minha experiência profissional para o LinkedIn
+Quais habilidades devo colocar no meu perfil?
+Crie um headline profissional para tecnologia
+Como fazer com que meu perfil se destaque para recrutadores?
